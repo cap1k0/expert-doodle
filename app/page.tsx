@@ -43,7 +43,7 @@ export default async function BlogIndex() {
           <div className="relative max-w-3xl">
             <p className="chip mb-8 px-3.5 py-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.22em] text-black/60">
               <span className="blob h-2 w-2 bg-gradient-to-br from-violet-500 via-orange-400 to-emerald-400" />
-              neither · nor · both
+              Think · Create · Survive
             </p>
 
             <h1 className="text-5xl font-semibold leading-[0.95] tracking-[-0.055em] sm:text-7xl lg:text-8xl">
